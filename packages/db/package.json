@@ -1,0 +1,25 @@
+{
+	"name": "@ex/db",
+	"version": "1.0.0",
+	"description": "",
+	"main": "src/index.ts",
+	"scripts": {
+		"generate": "dotenv -e ../../.env -- drizzle-kit generate",
+		"drizzle": "dotenv -e ../../.env -- drizzle-kit",
+		"studio": "dotenv -e ../../.env -- drizzle-kit studio",
+		
+		"type-check": "biome check --config-path ../..",
+		"build": "tsc -p ./tsconfig.build.json"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"packageManager": "pnpm@10.9.0",
+	"dependencies": {
+		"drizzle-kit": "^0.31.0",
+		"drizzle-orm": "^0.43.1"
+	},
+	"devDependencies": {
+		"tsc-alias": "^1.8.15"
+	}
+}
